@@ -1,0 +1,244 @@
+/* =====================================================
+   RESET DE BASE
+===================================================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+nav.navbar {
+    position: sticky;
+    top: 0;
+    background: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 2rem;
+    z-index: 100;
+}
+
+nav .logo-title {
+    display: flex;
+    align-items: center;
+}
+
+nav .logo {
+    height: 100px;
+    margin-right: 1rem;
+}
+
+nav .menu {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+nav .menu li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+nav .menu li a:hover {
+    border-bottom: 4px solid ;
+}
+
+
+
+
+
+footer {
+    text-align: center;
+    background-color: #333;
+    color: #fff;
+    padding: 1rem 0;
+}
+footer a {
+    color: inherit; 
+    text-decoration: underline;
+}
+
+
+
+
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+header, section {
+    max-width:1345px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+
+
+
+
+
+
+.portfolio-wrapper {
+    width: 100vw !important;     
+    max-width: 100% !important;   
+    display: flex;
+    justify-content: center;
+}
+
+.portfolio-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 60px;
+    width: 10000px;             
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+.portfolio-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: inherit;
+}
+
+.portfolio-item img {
+    width: 400px;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+.portfolio-item img:hover {
+    transform: scale(1.05);
+}
+
+
+.menu a {
+    padding: 10px 15px;
+    text-decoration: none;
+    color: #000;
+    border: 2px solid transparent;
+    transition: border 0.3s ease;
+  }
+  
+  .menu a:hover {
+    border: 2px solid black;
+    border-radius: 5px;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  
+
+  
+
+  .banniere {
+    position: relative;
+    width: 100%;
+    max-width: 1200px; 
+  }
+  
+  .banniere img {
+    width: 100%;
+    display: block;
+  }
+  
+  
+  .contenu {
+    position: absolute;
+    bottom: 20%;
+    left: 10%;
+  }
+  
+  
+  .texte {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 12px; 
+  }
+  
+  
+  .btn-abonner {
+    background-color: #f5b400;
+    color: #000;
+    padding: 16px 40px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+  
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .btn-abonner:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  }
+  
+
+
+
+   .contenu {
+    position: absolute;
+    bottom: 20%;
+    left: 10%;
+  }
+  
+
+  .texte {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 12px; 
+  }
+  
+
+  .btn-aperçu {
+    background-color: #8b8881;
+    color: #000;
+    padding: 16px 40px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+  
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .btn-aperçu:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  }
+  
+
+
+  
+  .menu a {
+    display: inline-block;          
+    text-decoration: none;
+    color: #000;
+    padding: 10px 20px;
+    border-radius: 12px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Hover */
+.menu a:hover {
+    background-color: #e60000;
+    color: #fff;
+}
+
+/* Bouton actif */
+.menu a.active {
+    background-color: #e60000; 
+    color: #fff;              
+}
+
+    
